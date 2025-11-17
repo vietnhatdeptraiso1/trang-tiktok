@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TikTok Clone - Video Thật & HTML Scroll</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body class="dark-mode">
+    <div class="main-container">
+      <div class="sidebar">
+        <div class="logo">TikTok</div>
+
+        <div class="search-bar">
+          <input type="text" placeholder="Tìm kiếm" />
+        </div>
+
+        <div class="sidebar-menu">
+          <a href="#" class="menu-item active">
+            <i class="fa fa-home"></i
+            ><span class="menu-text"> Dành cho bạn</span>
+          </a>
+          <a href="#" class="menu-item">
+            <i class="fa fa-user-plus"></i
+            ><span class="menu-text"> Đang Follow</span>
+          </a>
+          <a href="#" class="menu-item">
+            <i class="fa fa-video-camera"></i
+            ><span class="menu-text"> LIVE</span>
+          </a>
+        </div>
+
+        <div class="actions">
+          <button class="login-btn sidebar-login">Đăng nhập</button>
+        </div>
+      </div>
+
+      <div class="content-wrapper">
+        <div class="video-feed">
+          <div class="video-post" id="video-1">
+            <div class="video-content-area">
+              <div class="video-player-container">
+                <iframe
+                  src="https://www.youtube.com/embed/4vEwcuQnc5k"
+                  title="Món ăn vặt khiến bạn phải mắt chữ A, mồm chữ O 😁 #doanvat"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                  class="video-iframe"
+                ></iframe>
+                <div class="video-actions">
+                  <button class="action-btn">
+                    <i class="fa fa-heart"></i> 1.2M
+                  </button>
+                  <button class="action-btn">
+                    <i class="fa fa-comment"></i> 50K
+                  </button>
+                  <button class="action-btn">
+                    <i class="fa fa-share"></i> 2214
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="video-post" id="video-2">
+            <div class="video-content-area">
+              <div class="video-player-container">
+                <iframe
+                  src="https://www.youtube.com/embed/83nMA03Qk64"
+                  title="Ngày thứ 99 của chiến tranh lạnh"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                  class="video-iframe"
+                ></iframe>
+                <div class="video-actions">
+                  <button class="action-btn">
+                    <i class="fa fa-heart"></i> 800K
+                  </button>
+                  <button class="action-btn">
+                    <i class="fa fa-comment"></i> 30K
+                  </button>
+                  <button class="action-btn">
+                    <i class="fa fa-share"></i> Chia sẻ
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="video-post" id="video-3">
+            <div class="video-content-area">
+              <div class="video-player-container">
+                <iframe
+                  src="https://www.youtube.com/embed/L0uAmY2VKXU"
+                  title="Cậu bé không muốn ăn mì gói và cái kết"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                  class="video-iframe"
+                ></iframe>
+                <div class="video-actions">
+                  <button class="action-btn">
+                    <i class="fa fa-heart"></i> 500K
+                  </button>
+                  <button class="action-btn">
+                    <i class="fa fa-comment"></i> 20K
+                  </button>
+                  <button class="action-btn">
+                    <i class="fa fa-share"></i> Chia sẻ
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-actions">
+        <div class="right-top-login">
+          <button class="login-btn top-right-login">Đăng nhập</button>
+        </div>
+
+        <div class="right-bottom-nav">
+          <a href="#video-1" class="nav-link"
+            ><button class="nav-btn up"><i class="fa fa-angle-up"></i></button
+          ></a>
+          <a href="#video-2" class="nav-link"
+            ><button class="nav-btn down">
+              <i class="fa fa-angle-down"></i></button
+          ></a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
